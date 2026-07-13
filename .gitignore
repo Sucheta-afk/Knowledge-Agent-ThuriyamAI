@@ -1,0 +1,57 @@
+# --- Secrets ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --- Python ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+/knowledge-agent
+venv/
+.venv/
+env/
+ENV/
+
+# --- Generated data / vector store ---------------------------------------
+# Rebuilt from MongoDB by build_vector_index.py - don't commit binary index files.
+vector_store/
+*.index
+*.pkl
+*.faiss
+
+# --- Logs -----------------------------------------------------------------
+*.log
+logs/
+
+# --- IDE / editor -----------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# --- Jupyter ----------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Testing / coverage -------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Type checkers / linters --------------------------------------------
+.mypy_cache/
+.ruff_cache/
+
+# --- Streamlit ----------------------------------------------------------
+.streamlit/secrets.toml
